@@ -55,3 +55,13 @@ NEVER commit directly to `main`. Never force-push.
 2. `npm run build` succeeds
 3. Browser-verify the feature with Playwright MCP (screenshot as proof)
 4. Deploy visible on Netlify before declaring a session done
+
+## Session log (append-only)
+Rule: each session adds ONE entry ≤ 5 lines, committed with the session's final
+commit. Oldest-first; the top of this file stays instructions, the bottom is history.
+
+- [0] 2026-08-05 — shipped: Vite+React+TS+Tailwind scaffold; GitHub repo; Netlify
+  on https://lp-poke.netlify.app; branch renamed to main (GitHub default order lesson).
+  · decision: ESLint over oxlint (react-hooks rule ecosystem), Tailwind 4 CSS-first,
+    Playwright MCP for UI verification, per-session fresh opencode agents.
+  · next: roadmap[1] — fetch PokéAPI list with types, loading/error states.
