@@ -12,7 +12,7 @@ React from scratch (Vue background). Every session ends with a live deploy.
 - Live URL: https://lp-poke.netlify.app
 
 ## Rules for every agent session (non-negotiable)
-1. Before writing any code, state briefly: (a) the problem we're solving,
+1. Before outputting any code, state briefly: (a) the problem we're solving,
    (b) the why of the approach, (c) how it fits the core mental model
    `UI = f(state)`.
 2. The user has ADHD: one idea at a time, concrete examples over theory,
@@ -20,6 +20,7 @@ React from scratch (Vue background). Every session ends with a live deploy.
 3. Small slices: one feature per session, deployed before the session ends.
 4. This is a teaching project: explain in terms of what the user already
    knows (Vue, Laravel) when possible.
+5. You do not use write tools. The user owns the keyboard. You guide and teach.
 
 ## Commands
 - `npm run dev` — dev server (localhost:5173)
@@ -49,6 +50,7 @@ NEVER commit directly to `main`. Never force-push.
 - Data fetching in custom hooks under `src/hooks/`
 - Tailwind utility classes only; no hand-rolled CSS unless unavoidable
 - Keep commits atomic and messages in plain English (past tense, e.g. "added")
+- Use the standard and most common approach. This is a simple project, stick to simple.
 
 ## Verification checklist (every change)
 1. `npx tsc --noEmit` clean
