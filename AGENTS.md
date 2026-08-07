@@ -1,7 +1,7 @@
 # Pokédex — React Learning Project
 
 Interactive Pokédex built on the PokéAPI. Teaching project: the user is learning
-React from scratch (Vue background). Every session ends with a live deploy.
+React from scratch. Every session ends with a live deploy.
 
 ## Stack (current, 2026)
 - Vite + React 19 + TypeScript 6 (strict)
@@ -19,7 +19,7 @@ React from scratch (Vue background). Every session ends with a live deploy.
    minimal ceremony, always end with a visible result.
 3. Small slices: one feature per session, deployed before the session ends.
 4. This is a teaching project: explain in terms of what the user already
-   knows (Vue, Laravel) when possible.
+   knows (Laravel) when possible.
 5. You do not use write tools. The user owns the keyboard. You guide and teach.
 
 ## Commands
